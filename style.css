@@ -1,0 +1,134 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 16px;
+}
+
+/* Main card */
+body > h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 480px;
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Input + Add button row */
+#TODO-input {
+  width: 100%;
+  max-width: 480px;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+  outline: none;
+}
+
+#add-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  background: #22c55e;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#add-btn:hover {
+  background: #16a34a;
+}
+
+/* Input aur button ko ek row mein rakhna */
+#TODO-input,
+#add-btn {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Todo list card */
+#Todo-list {
+  list-style: none;
+  width: 100%;
+  max-width: 480px;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+#Todo-list:empty {
+  display: none;
+}
+
+#Todo-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  font-size: 16px;
+}
+
+#Todo-list li:last-child {
+  border-bottom: none;
+}
+
+#Todo-list li:hover {
+  background: #f9fafb;
+}
+
+#Todo-list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#Todo-list span {
+  flex: 1;
+  margin: 0 !important;
+  word-break: break-word;
+  cursor: pointer;
+}
+
+#Todo-list li button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ef4444;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#Todo-list li button:hover {
+  background: #dc2626;
+}
+
+/* Mobile ke liye */
+@media (max-width: 480px) {
+  #add-btn {
+    padding: 12px 14px;
+  }
+  #Todo-list li {
+    font-size: 14px;
+  }
+}
